@@ -1,0 +1,19 @@
+{
+  "name": "vpn-website",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "npx @tailwindcss/cli -i ./src/input.css -o ./src/output.css --watch"
+  },
+  "keywords": [
+    "vpn project"
+  ],
+  "author": "Ajay Jadhav",
+  "license": "ISC",
+  "description": "This is the talwind css v4 vpn project",
+  "dependencies": {
+    "@tailwindcss/cli": "^4.1.11",
+    "tailwindcss": "^4.1.11"
+  }
+}

@@ -1,0 +1,18 @@
+
+@theme{
+	
+	// We have to set the things that means colors , fontsizes and text and much more here to use in our project
+
+	--color-primary : #F53838;
+	--color-primary-text : #4F5665;
+	--font-primary : "Rubik", sans-serif;
+}
+
+
+// first make design then build.
+
+// if we put the hidden and after that put md:property   so it will be hidden on the sm (small devices but displayed on md,lg,xl and much more )
+
+
+
+// How can we set the width --->  max-w-[1440px]    ---> max-w-20 (Like this)	
